@@ -1,6 +1,6 @@
 import './home.css';
 import { useEffect } from 'react';
-import { Link, useLocation } from 'react-router-dom';
+import { useLocation } from 'react-router-dom';
 import ListaProjetos from '../../components/ListaProjetos/listaProjetos';
 import PublicacoesSelecionadas from '../../components/PublicacoesSelecionadas/publicacoesSelecionadas';
 import { links } from '../../content/perfil';
@@ -47,7 +47,6 @@ export default function Home(){
                 </div>
                 {apresentacao.paragrafos.map((texto, i) => <p key={i}>{texto}</p>)}
                 <p className="intro-links">
-                    <Link to="/experiencia">{t.menu.experiencia}</Link>
                     <a href={links.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
                     <a href={links.github} target="_blank" rel="noopener noreferrer">GitHub</a>
                     {links.curriculos.map((cv) => (

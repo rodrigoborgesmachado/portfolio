@@ -3,10 +3,16 @@ import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import api from '../../services/api';
 import PacmanLoader from '../PacmanLoader/PacmanLoader';
+import { projetosFixos } from '../../content/perfil';
 import { useIdioma } from '../../context/IdiomaContext/idiomaContext';
 
 const semTags = (html) => (html || '').replace(/<[^>]+>/g, '').trim();
 const POR_PAGINA = 6;
+
+const posicao = (p) => {
+    const i = projetosFixos.indexOf(p.titulo);
+    return i === -1 ? projetosFixos.length : i;
+};
 
 // Lista em linhas das postagens da API.
 // tipo: 'Featured_Projects' (projetos) ou 'Articles' (publicações).
@@ -31,7 +37,7 @@ export default function ListaProjetos({ tipo = 'Featured_Projects', pagina = fal
     useEffect(() => {
         if (pagina) window.scrollTo(0, 0);
         api.get(`/Postagem/pagged?page=1&quantity=200&tipoPostagem=${tipo}`)
-            .then(response => setItens(response.data.object || []))
+            .then(response => setItens([...(response.data.object || [])].sort((a, b) => posicao(a) - posicao(b))))
             .catch(() => setItens([]));
     }, [tipo, pagina]);
 

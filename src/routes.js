@@ -1,4 +1,4 @@
-import {BrowserRouter, Routes, Route} from 'react-router-dom';
+import {BrowserRouter, Routes, Route, Navigate} from 'react-router-dom';
 import Header from "./components/Header/header";
 import Footer from './components/Footer/footer';
 import Home from './pages/home/home';
@@ -7,7 +7,6 @@ import ListaProjetos from './components/ListaProjetos/listaProjetos';
 import Contato from './pages/contato/contato';
 import Repositorio from './pages/repositorio/repositorio';
 import Admin from './pages/admin/admin';
-import Experiencia from './pages/experiencia/experiencia';
 
 export default function RoutesApp(){
     return(
@@ -20,7 +19,7 @@ export default function RoutesApp(){
                 <Route path='/postagens' element={<main className='pagina'><ListaProjetos tipo='Articles' pagina/></main>}/>
                 <Route path='/contatos/assuntos' element={<Contato usaAssunto={true}/>}/>
                 <Route path='/contatos/' element={<Contato usaAssunto={false}/>}/>
-                <Route path='/experiencia' element={<Experiencia/>}/>
+                <Route path='/experiencia' element={<Navigate to='/' replace/>}/>
                 <Route path='/admin' element={<Admin/>}/>
                 <Route path='/' element={<Home/>}/>
             </Routes>

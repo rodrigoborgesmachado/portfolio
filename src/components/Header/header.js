@@ -12,7 +12,6 @@ export default function Header(){
             <Link className="navBar-nome" to="/">Rodrigo Machado</Link>
             <nav className="navBar-options" aria-label="Menu">
                 <Link className="navBar-link" to="/#projetos">{t.menu.projetos}</Link>
-                <NavLink className="navBar-link" to="/experiencia">{t.menu.experiencia}</NavLink>
                 <NavLink className="navBar-link" to="/contatos">{t.menu.contato}</NavLink>
                 <span className="navBar-idioma" role="group" aria-label={t.idiomaRotulo}>
                     {['pt', 'en'].map((op, i) => (
