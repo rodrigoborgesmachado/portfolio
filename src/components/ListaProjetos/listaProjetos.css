@@ -21,7 +21,7 @@
 
 .projeto-linha{
     display: grid;
-    grid-template-columns: 9.5rem minmax(0, 1fr) auto;
+    grid-template-columns: 12rem minmax(0, 1fr) auto;
     gap: 2rem;
     align-items: start;
     padding: 1.6rem 0;
@@ -36,8 +36,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    height: 6rem;
-    padding: 0.6rem;
+    aspect-ratio: 16 / 10;
     border-radius: 6px;
     background-color: var(--tile-color);
     overflow: hidden;
@@ -99,13 +98,8 @@
 
 @media (max-width: 640px){
     .projeto-linha{
-        grid-template-columns: 4.5rem minmax(0, 1fr);
+        grid-template-columns: 6rem minmax(0, 1fr);
         gap: 0.4rem 1rem;
-    }
-
-    .projeto-logo{
-        height: 3.25rem;
-        padding: 0.4rem;
     }
 
     .projeto-meta{

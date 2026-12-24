@@ -23,7 +23,7 @@ export const apresentacao = {
 };
 
 // Projetos fixos no topo da lista, nesta ordem (títulos exatos da API). Os demais seguem a ordem da API.
-export const projetosFixos = ['Portal RH', 'Questões Aqui', 'Aprova'];
+export const projetosFixos = ['Portal RH', 'Questões Aqui', 'Aprova', 'Sunsale Pedidos'];
 
 // Publicações mostradas na home (títulos exatos da API). A lista completa fica em /postagens.
 export const publicacoesSelecionadas = [
