@@ -15,10 +15,10 @@ export const apresentacao = {
     nome: 'Rodrigo Machado',
     linha: 'Desenvolvedor Full-Stack Sênior · .NET, React e TypeScript · Uberlândia, MG',
     paragrafos: [
-        'Trabalho com software há mais de 10 anos, principalmente com C# e .NET e, de uns anos para cá, também com React e TypeScript. Hoje atuo no produto da Property Control, uma plataforma de gestão de condomínios, e uso inglês no dia a dia.',
-        'Também lidero gente e decisões técnicas. Com uma equipe de três desenvolvedores, conduzi a modernização de um e-commerce: APIs de .NET Framework para .NET 8, banco de SQL Server para PostgreSQL e infraestrutura do Azure para a AWS. Também coordenei as entregas de quatro desenvolvedores em um produto financeiro.',
-        'Nas horas vagas eu construo e mantenho meus próprios produtos: um sistema de RH que atende várias marcas, uma plataforma de questões com mais de 1.000 usuários e preparatórios para Enem, UFU, IFTM e OAB. Estão todos aqui embaixo.',
-        'Fora do computador, pedalo e jogo de goleiro no futsal.',
+        'Trabalho com desenvolvimento de software há mais de dez anos, principalmente com C#, .NET, React e TypeScript. Gosto de acompanhar o caminho todo: entender o problema, construir a solução e ver as pessoas usando.',
+        'Além de programar, também lidero pessoas e participo das decisões técnicas.',
+        'Nas horas vagas, crio meus próprios projetos. Alguns nasceram para resolver um problema meu, outros para ajudar alguém da família. Estão todos aqui embaixo.',
+        'Fora do computador, gosto de pedalar e de jogar futsal.',
     ],
 };
 

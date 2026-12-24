@@ -1,5 +1,5 @@
 .intro{
-    padding: 4.5rem 0 3.5rem;
+    padding: 3rem 0 2.75rem;
 }
 
 .intro-saudacao{
@@ -11,20 +11,20 @@
 .intro-cabecalho{
     display: flex;
     align-items: center;
-    gap: 1.4rem;
-    margin-bottom: 1.5rem;
+    gap: 1.1rem;
+    margin-bottom: 1.25rem;
 }
 
 .intro-foto{
-    width: 6.25rem;
-    height: 6.25rem;
+    width: 4.75rem;
+    height: 4.75rem;
     border-radius: 50%;
     object-fit: cover;
     flex: 0 0 auto;
 }
 
 .intro h1{
-    font-size: clamp(2.4rem, 4.5vw, 3.3rem);
+    font-size: clamp(1.9rem, 3.5vw, 2.25rem);
     line-height: 1.15;
     letter-spacing: -0.01em;
 }
@@ -32,24 +32,24 @@
 .intro-linha{
     color: var(--text-muted);
     margin-top: 0.15rem;
-    font-size: 1.1rem;
+    font-size: 1rem;
 }
 
 .intro > p:not(.intro-saudacao):not(.intro-links){
-    font-size: 1.2rem;
-    max-width: 66ch;
+    font-size: 1.0625rem;
+    max-width: 68ch;
 }
 
 .intro > p + p{
-    margin-top: 0.9rem;
+    margin-top: 0.75rem;
 }
 
 .intro-links{
     display: flex;
     flex-wrap: wrap;
     gap: 0.4rem 1.25rem;
-    margin-top: 1.5rem !important;
-    font-size: 1.05rem;
+    margin-top: 1.25rem !important;
+    font-size: 1rem;
 }
 
 .intro-links a{
@@ -69,15 +69,15 @@
     }
 
     .intro h1{
-        font-size: 1.9rem;
+        font-size: 1.6rem;
     }
 
     .intro > p:not(.intro-saudacao):not(.intro-links){
-        font-size: 1.075rem;
+        font-size: 1rem;
     }
 
     .intro-foto{
-        width: 5rem;
-        height: 5rem;
+        width: 4rem;
+        height: 4rem;
     }
 }

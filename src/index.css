@@ -257,7 +257,7 @@
   /* ===== Layout geral (redesign) ===== */
   body{
     font-family: 'Source Sans 3', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
-    font-size: 1.0625rem;
+    font-size: 1rem;
     line-height: 1.6;
     -webkit-font-smoothing: antialiased;
   }
@@ -268,12 +268,12 @@
   }
 
   h2{
-    font-size: 1.75rem;
+    font-size: 1.4rem;
     line-height: 1.25;
   }
 
   .App{
-    max-width: 1060px;
+    max-width: 980px;
     padding: 0 clamp(20px, 4vw, 48px);
     align-items: stretch;
   }
@@ -288,7 +288,7 @@
   }
 
   .pagina h1{
-    font-size: clamp(2rem, 3.5vw, 2.6rem);
+    font-size: clamp(1.7rem, 3vw, 2.1rem);
     line-height: 1.2;
   }
 
@@ -301,19 +301,6 @@
     color: var(--background-color);
   }
 
-  /* Escala maior em telas largas: tudo que usa rem cresce junto */
   html{
     font-size: 16px;
-  }
-
-  @media (min-width: 1100px){
-    html{
-      font-size: 17px;
-    }
-  }
-
-  @media (min-width: 1500px){
-    html{
-      font-size: 18px;
-    }
   }
